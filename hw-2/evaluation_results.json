@@ -1,27 +1,32 @@
 {
-  "captions": {
-    "2575647360_f5de38c751.jpg": "formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal",
-    "263854883_0f320c1562.jpg": "cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth",
-    "3208074567_ac44aeb3f3.jpg": "haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired",
-    "3715469645_6d1dc019b3.jpg": "playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen",
-    "2715035273_8fc8b1291c.jpg": "dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives",
-    "429851331_b248ca01cd.jpg": "officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers",
-    "150387174_24825cf871.jpg": "shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy",
-    "3384314832_dffc944152.jpg": "officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers",
-    "3741462565_cc35966b7a.jpg": "pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale",
-    "3567061016_62768dcce1.jpg": "cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth"
-  },
+  "captions": {},
   "statistics": {
-    "total_images_processed": 10,
-    "failed_images": 0,
-    "avg_caption_length": 25.0,
-    "min_caption_length": 25.0,
-    "max_caption_length": 25.0,
-    "std_caption_length": 0.0,
-    "unique_words_generated": 8,
-    "vocabulary_coverage": 0.409626216077829,
+    "total_images_processed": 0,
+    "failed_images": 15,
+    "avg_caption_length": 0,
+    "min_caption_length": 0,
+    "max_caption_length": 0,
+    "std_caption_length": 0,
+    "unique_words_generated": 0,
+    "vocabulary_coverage": 0.0,
     "method_used": "beam_search"
   },
-  "failed_images": [],
+  "failed_images": [
+    "2575647360_f5de38c751.jpg",
+    "263854883_0f320c1562.jpg",
+    "3208074567_ac44aeb3f3.jpg",
+    "3715469645_6d1dc019b3.jpg",
+    "2715035273_8fc8b1291c.jpg",
+    "429851331_b248ca01cd.jpg",
+    "150387174_24825cf871.jpg",
+    "3384314832_dffc944152.jpg",
+    "3741462565_cc35966b7a.jpg",
+    "3567061016_62768dcce1.jpg",
+    "3245460937_2710a82709.jpg",
+    "3627011534_485f667b10.jpg",
+    "2885387575_9127ea10f1.jpg",
+    "2994179598_a45c2732b5.jpg",
+    "2918769188_565dd48060.jpg"
+  ],
   "method_used": "beam_search"
 }
