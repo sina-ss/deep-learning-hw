@@ -1,24 +1,27 @@
 {
   "captions": {
-    "2575647360_f5de38c751.jpg": "formal racing greyhound downhill greyhound formal market surface racing alley formal greyhound formal haired greyhound formal haired bird greyhound market",
-    "263854883_0f320c1562.jpg": "cloth santa cloth haired cloth haired cloth clothes cloth parasailing cloth parasailing cloth clothes parasailing clothes parasailing cloth clothes officer",
-    "3208074567_ac44aeb3f3.jpg": "haired showing haired showing haired descending haired showing masks descending haired showing haired showing haired descending masks clothes haired bandanna",
-    "3715469645_6d1dc019b3.jpg": "playpen rests playpen rests playpen downhill playpen downhill rests playpen lights soccer playpen rests playpen rests playpen soccer rests lights",
-    "2715035273_8fc8b1291c.jpg": "dives soccer sandals soccer dives wading dives soccer dives swim dives soccer dives soccer dives soccer cones dives soccer sandals",
-    "429851331_b248ca01cd.jpg": "officers cloth officers cloth bleachers officers cloth bleachers officers cloth officers cloth officers pointing downhill officers cans downhill officers cloth",
-    "150387174_24825cf871.jpg": "shaggy carried shaggy carried shaggy sheer shaggy heels clouds shaggy carried shaggy carried shaggy carried downhill shaggy clouds shaggy clouds",
-    "3384314832_dffc944152.jpg": "officers wakeboarder officers gun officers gathering officers soccer officers soccer within clothes officers gun gathering officers gun officers gun officers",
-    "3741462565_cc35966b7a.jpg": "prepares lots pale windsurfer pale summer cheer parasailing downhill pink lots windsurfer parasailing pink cheer pale parasailing pink hits windsurfer",
-    "3567061016_62768dcce1.jpg": "multiple pit fence team display pit cloth pit boarding pit multiple display cloth downhill fence team downhill team pit boarding"
+    "2575647360_f5de38c751.jpg": "formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal formal",
+    "263854883_0f320c1562.jpg": "cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth",
+    "3208074567_ac44aeb3f3.jpg": "haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired haired",
+    "3715469645_6d1dc019b3.jpg": "playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen playpen",
+    "2715035273_8fc8b1291c.jpg": "dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives dives",
+    "429851331_b248ca01cd.jpg": "officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers",
+    "150387174_24825cf871.jpg": "shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy shaggy",
+    "3384314832_dffc944152.jpg": "officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers officers",
+    "3741462565_cc35966b7a.jpg": "pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale pale",
+    "3567061016_62768dcce1.jpg": "cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth cloth"
   },
   "statistics": {
     "total_images_processed": 10,
     "failed_images": 0,
-    "avg_caption_length": 20.0,
-    "min_caption_length": 20.0,
-    "max_caption_length": 20.0,
-    "unique_words_generated": 54,
-    "vocabulary_coverage": 2.7649769585253456
+    "avg_caption_length": 25.0,
+    "min_caption_length": 25.0,
+    "max_caption_length": 25.0,
+    "std_caption_length": 0.0,
+    "unique_words_generated": 8,
+    "vocabulary_coverage": 0.409626216077829,
+    "method_used": "beam_search"
   },
-  "failed_images": []
+  "failed_images": [],
+  "method_used": "beam_search"
 }
